@@ -1,0 +1,14 @@
+E:\Csharp\Csharp核心小项目\贪吃蛇\bin\Debug\net8.0\贪吃蛇.exe
+E:\Csharp\Csharp核心小项目\贪吃蛇\bin\Debug\net8.0\贪吃蛇.deps.json
+E:\Csharp\Csharp核心小项目\贪吃蛇\bin\Debug\net8.0\贪吃蛇.runtimeconfig.json
+E:\Csharp\Csharp核心小项目\贪吃蛇\bin\Debug\net8.0\贪吃蛇.dll
+E:\Csharp\Csharp核心小项目\贪吃蛇\bin\Debug\net8.0\贪吃蛇.pdb
+E:\Csharp\Csharp核心小项目\贪吃蛇\obj\Debug\net8.0\贪吃蛇.GeneratedMSBuildEditorConfig.editorconfig
+E:\Csharp\Csharp核心小项目\贪吃蛇\obj\Debug\net8.0\贪吃蛇.AssemblyInfoInputs.cache
+E:\Csharp\Csharp核心小项目\贪吃蛇\obj\Debug\net8.0\贪吃蛇.AssemblyInfo.cs
+E:\Csharp\Csharp核心小项目\贪吃蛇\obj\Debug\net8.0\贪吃蛇.csproj.CoreCompileInputs.cache
+E:\Csharp\Csharp核心小项目\贪吃蛇\obj\Debug\net8.0\贪吃蛇.dll
+E:\Csharp\Csharp核心小项目\贪吃蛇\obj\Debug\net8.0\refint\贪吃蛇.dll
+E:\Csharp\Csharp核心小项目\贪吃蛇\obj\Debug\net8.0\贪吃蛇.pdb
+E:\Csharp\Csharp核心小项目\贪吃蛇\obj\Debug\net8.0\贪吃蛇.genruntimeconfig.cache
+E:\Csharp\Csharp核心小项目\贪吃蛇\obj\Debug\net8.0\ref\贪吃蛇.dll
